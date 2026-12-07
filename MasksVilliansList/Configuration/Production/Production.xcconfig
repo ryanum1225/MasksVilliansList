@@ -1,0 +1,16 @@
+//
+//  Production.xcconfig
+//  MasksVilliansList
+//
+//  Created by Ryan Umare on 12/1/26.
+//
+
+// Configuration settings file format documentation can be found at:
+// https://developer.apple.com/documentation/xcode/adding-a-build-configuration-file-to-your-project
+
+#include "../Base/Base.xcconfig"
+
+ASSETCATALOG_COMPILER_APPICON_NAME = $(inherited)
+CONFIGURATION_NAME = Production
+PRODUCT_BUNDLE_IDENTIFIER = $(inherited)
+PRODUCT_BUNDLE_NAME = $(inherited)
